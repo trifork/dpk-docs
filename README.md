@@ -17,6 +17,7 @@ Github repository hosting the setup for the Digital Post Komponent.
 - [Flux](https://github.com/trifork/dpk-flux/) - TCS test/prod repository
 - [Docker](https://github.com/trifork/dpk-docker) - Repository hosting a docker-compose setup
 - [Test-Data-Generator](https://github.com/trifork/dpk-test-data-generator) - Small service for sending test data
+- [Ops-Service](https://github.com/trifork/dpk-ops) - Operator service for various production operations (uploading new templates, follow up on letters, auditlogging of DB access)
 
 ## Technology Used
 * **Git** for source control, and **Github** as source repository
